@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-02T02:02:12.350Z",
+  "fetchedAt": "2026-12-03T02:03:36.086Z",
   "baseRate": {
     "value": 4,
-    "source": "Inferred from SONIA 3.99% (2026-11-27), rounded to nearest 0.25% Bank Rate step — BoE via FRED IUDSOIA"
+    "source": "Inferred from SONIA 3.99% (2026-11-30), rounded to nearest 0.25% Bank Rate step — BoE via FRED IUDSOIA"
   },
   "btlMortgageRate": {
     "value": 5.5,
